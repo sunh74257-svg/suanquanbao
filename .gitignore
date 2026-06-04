@@ -4,3 +4,4 @@ dist/
 __MACOSX/
 .env
 .env.local
+.history

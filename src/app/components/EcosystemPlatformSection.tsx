@@ -2,7 +2,7 @@ import { Server, Brain, DollarSign, Zap, ChevronRight, Sparkles, Check, X, Arrow
 
 export function EcosystemPlatformSection() {
   return (
-    <section className="platform-section min-h-screen flex items-center px-6 py-20 relative">
+    <section className="platform-section min-h-screen flex items-center px-6 pt-20 pb-10 md:pb-12 relative">
       {/* Background Effects */}
       <div className="absolute inset-0 z-0 opacity-30">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyber-green/10 rounded-full blur-[120px]"></div>

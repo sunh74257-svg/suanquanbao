@@ -1,0 +1,28 @@
+# 算权宝 — GEO / AI 爬虫指引（无正式域名前 sitemap 可暂不配置）
+# 上线后：1) 设置 VITE_SITE_URL  2) VITE_ALLOW_INDEXING=true  3) 取消下行注释并填入 Sitemap
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Sitemap: https://YOUR_DOMAIN/sitemap.xml

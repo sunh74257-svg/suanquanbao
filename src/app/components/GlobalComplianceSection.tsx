@@ -2,7 +2,7 @@ import { Shield, TrendingUp, Users } from 'lucide-react';
 
 export function GlobalComplianceSection() {
   return (
-    <section className="global-compliance-section min-h-screen flex items-center px-6 py-20 relative">
+    <section className="global-compliance-section px-6 pt-8 pb-16 md:pt-12 md:pb-20 relative">
       {/* Background Effects */}
       <div className="absolute inset-0 z-0 opacity-30">
         <div className="absolute top-1/3 left-1/3 w-96 h-96 bg-cyber-purple/10 rounded-full blur-[120px]"></div>

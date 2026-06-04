@@ -708,6 +708,24 @@
     padding-bottom: 56px !important;
   }
 
+  .platform-section {
+    padding-bottom: 32px !important;
+  }
+
+  .leap-section {
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+
+  .global-expansion-section {
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+
+  .global-compliance-section {
+    padding-top: 32px !important;
+  }
+
   .intro-section .mb-20,
   .platform-section .mb-16,
   .leap-section .mb-16,

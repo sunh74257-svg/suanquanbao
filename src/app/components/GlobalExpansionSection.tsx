@@ -2,7 +2,7 @@ import { Building, Zap, Database, Globe } from 'lucide-react';
 
 export function GlobalExpansionSection() {
   return (
-    <section className="global-expansion-section min-h-screen flex items-center px-6 py-20 relative">
+    <section className="global-expansion-section px-6 pt-8 pb-10 md:pt-12 md:pb-12 relative">
       {/* Background Effects */}
       <div className="absolute inset-0 z-0 opacity-30">
         <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-cyber-blue/10 rounded-full blur-[120px]"></div>
